@@ -1,0 +1,2 @@
+# simpleminigames
+minigames for kids
